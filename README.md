@@ -1,5 +1,7 @@
 # in_mo
 
+<img src="in_mo-icon.png" alt="in_mo icon" width="128" />
+
 **in_mo — InstaEclipse 0.8.2 rebuilt with a clean, professional Apple Settings-style UI. UI-only rebuild, all functionality identical.**
 
 in_mo is the real InstaEclipse 0.8.2 APK (`ps.reso.instaeclipse`, v0.8.2 / code 20), rebuilt with a simple, clean home screen — dark grouped cards, green toggles, no big title at the top — and renamed to **in_mo**, with a new cool dark neon-ghost logo.
@@ -40,7 +42,7 @@ Turn **both** view-once switches on to save a view-once photo. Both are OFF by d
 
 - Android 9 and newer.
 - Framework: LSPosed / Vector (libxposed) or LSPatch 1.0+.
-- **Status:** this UI rebuild was verified on a build machine only (apktool build, zipalign, v1+v2+v3 signing, layouts parse). It has **not** been run on a phone yet — on-device testing is still pending. If a switch does not work after an Instagram update, check the Features tab / logs first.
+- **Status:** this UI rebuild was verified on a build machine only (apktool build, zipalign, APK Signature Scheme v3 signing, layouts parse). It has **not** been run on a phone yet — on-device testing is still pending. If a switch does not work after an Instagram update, check the Features tab / logs first.
 
 ## Installation
 
@@ -63,7 +65,7 @@ Turn **both** view-once switches on to save a view-once photo. Both are OFF by d
 Get the APK from **Releases** on this repo — `in_mo-0.8.2-AppleUI.apk`.
 
 - Source APK: InstaEclipse 0.8.2, SHA256 `b1308bdf4edc2956671fe5a0ec04972ba77a25edd51e144072b9b157755d2dc5`
-- AppleUI rebuild: SHA256 will be listed on the Release page
+- in_mo rebuild (`in_mo-0.8.2-AppleUI.apk`): SHA256 `436756d6f488caf1289719372f0b249423142f4f77f4f97c92f020970fba208e`
 
 ## License / Disclaimer
 
