@@ -13,7 +13,7 @@ in_mo is the real InstaEclipse 0.8.2 APK (`ps.reso.instaeclipse`, v0.8.2 / code 
 in_mo is an Xposed module for Instagram. It does not change Instagram itself — it hooks into it at runtime.
 
 1. **Install / patch:** install in_mo, then either enable it in LSPosed / Vector and tick Instagram (rooted), or re-patch Instagram with it in LSPatch (no root, Manager mode).
-2. **Open in_mo:** the home screen shows the module status, e.g. `Instagram 457.0.0.55.73 · Module loaded`.
+2. **Open in_mo:** the home screen shows the module status, e.g. `Instagram 451.0.0.20.80 · Module loaded`.
 3. **Turn both view-once switches ON:**
    - **Unlock View-Once/Twice** — keeps a view-once photo in the chat
    - **Download DM Photos & Videos** — save with Instagram's Save button
@@ -37,8 +37,7 @@ Turn **both** view-once switches on to save a view-once photo. Both are OFF by d
 
 | Instagram version | Channel | Notes |
 |---|---|---|
-| **451.0.0.20.80** | Beta / Alpha | **Recommended for compatibility** — listed version for this build |
-| 457.0.0.55.73 | Stable | Version shown as `Module loaded` in the reference screenshot |
+| **451.0.0.20.80 and earlier** | Beta / Alpha | **Works only on this version and before** — do not use a newer Instagram version |
 
 - Android 9 and newer.
 - Framework: LSPosed / Vector (libxposed) or LSPatch 1.0+.
